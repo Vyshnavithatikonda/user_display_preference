@@ -1,0 +1,77 @@
+<h2 class="page-title">Details</h2>
+
+<div class="details-container" [ngClass]="layout">
+
+  <!-- 🔹 HEADER (12-column / full width) -->
+  <div
+    class="detail-card header-card"
+    draggable="true"
+    (dragstart)="onDragStart($event)"
+    (dragend)="onDragEnd($event)"
+  >
+    <label>User Summary</label>
+    <div class="value">
+      <strong>{{ details.name }}</strong> — {{ details.role }}
+    </div>
+    <div class="sub-text">
+      Status: {{ details.status }} | Location: {{ details.location }}
+    </div>
+  </div>
+
+  <!-- 🔹 CARD 1 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Account Role</label>
+    <div class="value">{{ details.role }}</div>
+  </div>
+
+  <!-- 🔹 CARD 2 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Account Status</label>
+    <div class="value">{{ details.status }}</div>
+  </div>
+
+  <!-- 🔹 CARD 3 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Country</label>
+    <div class="value">{{ details.location }}</div>
+  </div>
+
+  <!-- 🔹 CARD 4 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Department</label>
+    <div class="value">Engineering</div>
+  </div>
+
+  <!-- 🔹 CARD 5 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Access Level</label>
+    <div class="value">Standard User</div>
+  </div>
+
+  <!-- 🔹 CARD 6 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Last Login</label>
+    <div class="value">2 days ago</div>
+  </div>
+
+  <!-- 🔹 CARD 7 -->
+  <div class="detail-card" draggable="true"
+       (dragstart)="onDragStart($event)"
+       (dragend)="onDragEnd($event)">
+    <label>Account Created</label>
+    <div class="value">Jan 12, 2024</div>
+  </div>
+
+</div>

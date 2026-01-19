@@ -1,0 +1,16 @@
+<table [ngClass]="tableClass">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Role</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{ user.name }}</td>
+      <td>{{ user.role }}</td>
+      <td>{{ user.status }}</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,33 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th {
+  background-color: #f9fafb;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+th, td {
+  border: 1px solid #e5e7eb;
+}
+
+/* Density handling (already part of logic) */
+.table-default td {
+  padding: 12px;
+}
+
+.table-condensed td {
+  padding: 6px;
+}
+
+.table-spacious td {
+  padding: 20px;
+}
+
+tr:hover {
+  background-color: #f9fafb;
+}

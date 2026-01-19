@@ -1,0 +1,42 @@
+h2 {
+  margin-bottom: 16px;
+}
+
+.density-option {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.density-option label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.preview-table {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+}
+
+.preview-table th {
+  background-color: #f9fafb;
+  font-size: 13px;
+}
+
+.preview-table th,
+.preview-table td {
+  border: 1px solid #e5e7eb;
+}
+.density-option {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preview-table {
+  margin-top: 8px;
+}

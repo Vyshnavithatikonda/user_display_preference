@@ -1,0 +1,10 @@
+<div class="header">
+  <div class="title">User Display Preferences</div>
+
+  <div class="auth" *ngIf="authService.getCurrentUser()">
+    <span>
+      Logged in as: {{ authService.getCurrentUser() }}
+    </span>
+    <button (click)="logout()">Logout</button>
+  </div>
+</div>

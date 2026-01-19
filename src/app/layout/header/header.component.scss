@@ -1,0 +1,40 @@
+.header {
+  height: 56px;
+  background-color: #1f2937;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth span {
+  margin-right: 12px;
+  font-size: 13px;
+}
+
+.auth button {
+  background: transparent;
+  border: 1px solid #9ca3af;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.auth button:hover {
+  background-color: #374151;
+}
+.auth button {
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.auth button:hover {
+  background-color: #374151;
+  border-color: #d1d5db;
+}

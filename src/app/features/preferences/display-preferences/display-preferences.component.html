@@ -1,0 +1,103 @@
+<h2>Table Density</h2>
+
+<div class="density-option">
+  <label>
+    <input
+      type="radio"
+      name="density"
+      [checked]="selectedDensity === 'default'"
+      (change)="changeDensity('default')" />
+    Default view
+  </label>
+
+  <!-- Preview table -->
+  <table class="preview-table table-default">
+    <thead>
+      <tr>
+        <th>Column header</th>
+        <th>Column header</th>
+        <th>Column header</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="density-option">
+  <label>
+    <input
+      type="radio"
+      name="density"
+      [checked]="selectedDensity === 'condensed'"
+      (change)="changeDensity('condensed')" />
+    Condensed view
+  </label>
+
+  <!-- Preview table -->
+  <table class="preview-table table-condensed">
+    <thead>
+      <tr>
+        <th>Column header</th>
+        <th>Column header</th>
+        <th>Column header</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="density-option">
+  <label>
+    <input
+      type="radio"
+      name="density"
+      [checked]="selectedDensity === 'spacious'"
+      (change)="changeDensity('spacious')" />
+    Spacious view
+  </label>
+
+  <!-- Preview table -->
+  <table class="preview-table table-spacious">
+    <thead>
+      <tr>
+        <th>Column header</th>
+        <th>Column header</th>
+        <th>Column header</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+      <tr>
+        <td>Metric</td>
+        <td>Metric</td>
+        <td>Metric</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

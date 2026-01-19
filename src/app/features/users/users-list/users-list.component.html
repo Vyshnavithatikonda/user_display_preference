@@ -1,0 +1,15 @@
+<div class="users-page">
+  <h2>Users</h2>
+
+  <ng-container *ngIf="auth.getCurrentUser(); else noUser">
+    <p class="count">
+      Total Users: <strong>{{ userCount }}</strong>
+    </p>
+
+    <app-users-table></app-users-table>
+  </ng-container>
+
+  <ng-template #noUser>
+    <p>Please login to view users.</p>
+  </ng-template>
+</div>

@@ -1,0 +1,182 @@
+.page-title {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.layout-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.layout-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.layout-item.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.layout-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* hide native radio but keep it accessible */
+.layout-label input {
+  accent-color: #2563eb;
+}
+
+/* preview box */
+.layout-preview {
+  width: 42px;
+  height: 28px;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+
+/* GRID PREVIEWS */
+.layout-preview.grid-1 {
+  background: linear-gradient(to right, #9ca3af 100%);
+}
+
+.layout-preview.grid-2 {
+  background: linear-gradient(to right, #9ca3af 50%, #e5e7eb 50%);
+}
+
+.layout-preview.grid-3 {
+  background: linear-gradient(
+    to right,
+    #9ca3af 33%,
+    #e5e7eb 33%,
+    #e5e7eb 66%
+  );
+}
+
+/* HORIZONTAL PREVIEWS */
+.layout-preview.horizontal-1 {
+  background: linear-gradient(
+    to bottom,
+    #9ca3af 50%,
+    #e5e7eb 50%
+  );
+}
+
+.layout-preview.horizontal-2 {
+  background: linear-gradient(
+    to bottom,
+    #9ca3af 33%,
+    #e5e7eb 33%,
+    #e5e7eb 66%
+  );
+}
+
+/* VERTICAL PREVIEWS */
+.layout-preview.vertical-1 {
+  background: linear-gradient(
+    to right,
+    #9ca3af 50%,
+    #e5e7eb 50%
+  );
+}
+
+.layout-preview.vertical-2 {
+  background: linear-gradient(
+    to right,
+    #9ca3af 33%,
+    #e5e7eb 33%,
+    #e5e7eb 66%
+  );
+}
+
+.layout-name {
+  font-size: 14px;
+  color: #374151;
+}
+/* ================= NEW LAYOUT PREVIEWS ================= */
+
+/* 1️⃣ Three-Column Grid (Equal Columns) */
+.layout-preview.three-column {
+  background: linear-gradient(
+    to right,
+    #9ca3af 33%,
+    #e5e7eb 33%,
+    #e5e7eb 66%,
+    #9ca3af 66%
+  );
+}
+
+/* 2️⃣ Header + Two-Column Content */
+.layout-preview.header-two-column {
+  background:
+    linear-gradient(
+      to bottom,
+      #9ca3af 40%,
+      transparent 40%
+    ),
+    linear-gradient(
+      to right,
+      #e5e7eb 50%,
+      #9ca3af 50%
+    );
+}
+
+/* 3️⃣ Left Sidebar Layout */
+.layout-preview.sidebar-left {
+  background: linear-gradient(
+    to right,
+    #9ca3af 30%,
+    #e5e7eb 30%
+  );
+}
+
+/* 4️⃣ Right Sidebar Layout */
+.layout-preview.sidebar-right {
+  background: linear-gradient(
+    to right,
+    #e5e7eb 70%,
+    #9ca3af 70%
+  );
+}
+/* ================= HEADER 12-6-6 PREVIEW ================= */
+
+.layout-preview.header-12-6-6 {
+  background:
+    /* Header */
+    linear-gradient(
+      to bottom,
+      #9ca3af 40%,
+      transparent 40%
+    ),
+    /* Two columns below */
+    linear-gradient(
+      to right,
+      #9ca3af 50%,
+      #e5e7eb 50%
+    );
+}
+/* NEW LAYOUT PREVIEWS */
+
+.layout-preview.top-1-bottom-4 {
+  background:
+    linear-gradient(#9ca3af 40%, transparent 40%),
+    linear-gradient(to right, #e5e7eb 50%, #9ca3af 50%);
+  background-size: 100% 100%, 100% 60%;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+}
+
+.layout-preview.top-4-bottom-1 {
+  background:
+    linear-gradient(to right, #9ca3af 50%, #e5e7eb 50%),
+    linear-gradient(#9ca3af 40%, transparent 40%);
+  background-size: 100% 60%, 100% 100%;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+}

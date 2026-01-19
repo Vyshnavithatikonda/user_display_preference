@@ -1,0 +1,35 @@
+<h2 class="page-title">Layout Settings</h2>
+
+<div class="layout-list">
+
+  <div
+    class="layout-item"
+    *ngFor="let layout of layouts"
+    [class.active]="selected === layout"
+  >
+    <!-- Single interactive control (radio wrapped in label) -->
+    <label class="layout-label">
+
+      <input
+        type="radio"
+        name="layout"
+        [checked]="selected === layout"
+        (change)="select(layout)"
+      />
+
+      <!-- Layout preview -->
+      <div
+        class="layout-preview"
+        [ngClass]="layout"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Layout name -->
+      <span class="layout-name">
+        {{ layout }}
+      </span>
+
+    </label>
+  </div>
+
+</div>
